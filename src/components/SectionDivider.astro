@@ -1,0 +1,12 @@
+---
+interface Props {
+  class?: string;
+}
+
+const { class: className = '' } = Astro.props;
+---
+
+<div
+  class={`h-8 border-y z-[100px] border-zinc-200 dark:bg-zinc-900 h-12 dark:border-zinc-800 dark:bg-zinc-950/70 [background-image:repeating-linear-gradient(135deg,rgba(24,24,27,0.08)_0px,rgba(24,24,27,0.08)_2px,transparent_2px,transparent_10px)] dark:bg-[repeating-linear-gradient(135deg,_transparent_0_8px,_rgba(255,255,255,0.06)_8px_9px)] ${className}`}
+>
+</div>
